@@ -7,13 +7,15 @@ import SaveConfig from './pages/SaveConfig'
 import SaveSttConfig from './pages/SaveSttConfig';
 import SaveLlmConfig from './pages/SaveLlmConfig';
 import SaveTtsConfig from './pages/SaveTtsConfig';
+import Home from './pages/Home';
 
 function App() {
 
   return (
     <div className='container'>
       <Routes>
-        <Route path="/" element={<SaveConfig />}></Route>
+        <Route path="/" element={<Home />}></Route>
+        <Route path="/saveConfig" element={<SaveConfig />}></Route>
         <Route path="/saveSttConfig" element={<SaveSttConfig />}></Route>
         <Route path="/saveLlmConfig" element={<SaveLlmConfig />}></Route>
         <Route path="/saveTtsConfig" element={<SaveTtsConfig />}></Route>

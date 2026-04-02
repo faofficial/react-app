@@ -35,8 +35,7 @@ function SaveSttConfig(){
             console.error("backend nere", err)
             
         }
-        navigate("/")
-        //navigate("/SaveConfig")
+        navigate("/SaveConfig")
     } 
 
     return(

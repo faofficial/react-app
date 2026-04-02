@@ -35,8 +35,7 @@ const [formData, setFormData] = useState({})
             console.error("backend nere", err)
             
         }
-        navigate("/")
-        //navigate("/SaveConfig")
+       navigate("/SaveConfig")
     } 
 
     return(
