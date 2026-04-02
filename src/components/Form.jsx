@@ -43,7 +43,7 @@ function Form({ inputs, formData, setFormData, handleSubmit}){
                 <input 
                 type="number"
                 name={field.name}
-                value={data[field.name] || ""}
+                value={formData[field.name] || ""}
                 onChange={handleChange}
                 />
             )
@@ -53,7 +53,7 @@ function Form({ inputs, formData, setFormData, handleSubmit}){
                     <input 
                     type="text"
                     name={field.name}
-                    value={data[field.name] || ""}
+                    value={formData[field.name] || ""}
                     onChange={handleChange}
                     />
                 )
