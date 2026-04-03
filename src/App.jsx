@@ -8,6 +8,8 @@ import SaveSttConfig from './pages/SaveSttConfig';
 import SaveLlmConfig from './pages/SaveLlmConfig';
 import SaveTtsConfig from './pages/SaveTtsConfig';
 import Home from './pages/Home';
+import DeleteModel from './pages/DeleteModel';
+import DeleteDemo from './pages/DeleteDemo';
 
 function App() {
 
@@ -19,7 +21,8 @@ function App() {
         <Route path="/saveSttConfig" element={<SaveSttConfig />}></Route>
         <Route path="/saveLlmConfig" element={<SaveLlmConfig />}></Route>
         <Route path="/saveTtsConfig" element={<SaveTtsConfig />}></Route>
-
+        <Route path="/deleteModel" element={<DeleteModel />}></Route>
+        <Route path="/deleteDemo" element={<DeleteDemo />}></Route>
 
         <Route path="*" element={<p>Fallback route: sidan hittades inte</p>} />
       </Routes>

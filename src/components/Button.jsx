@@ -1,7 +1,7 @@
-function Button({children, onClick, disabled = false, ...rest}){
+function Button({children, onClick, disabled = false}){
 
     return(
-        <button onClick={onClick} disabled={disabled} {...rest}>
+        <button onClick={onClick} disabled={disabled}>
       {children}
     </button>
     )
