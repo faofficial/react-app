@@ -8,7 +8,6 @@ function DeleteModel(){
     const navigate = useNavigate()
 
     useEffect(() => {
-
         const fetchData = async () => {
             try{
         const res = await fetch("http://localhost:8080/getModels",{
@@ -21,8 +20,8 @@ function DeleteModel(){
         }
 
         const data = await res.json();
-        
         setModels(data)
+
             }catch(err){
                 console.error("backend nere", err)
                 setModels([
@@ -41,11 +40,10 @@ function DeleteModel(){
                  {models.map(model =>(
                     <div  key={model.id}>
                     <p>Model:  {model.name}</p>  <br />
-                    <Button onClick={() => navigate("/")}>
-                       Radera {model.name} <br /> 
-                    </Button> </div>)) }
+                    <Button children={"Radera " + model.name} onClick={() => navigate("/")} />
+                     </div>)) }
                     <br />
-                    <Button onClick={() => navigate("/")}>Tillbaka</Button>
+                    <Button children={"Tillbaka"} onClick={() => navigate("/")} />
         </div>
     )
 }

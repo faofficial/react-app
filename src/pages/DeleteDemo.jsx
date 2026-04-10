@@ -42,9 +42,8 @@ function DeleteDemo(){
             {demos.map(demo => (
             <div key={demo.id}>
             <p>Demo: {demo.name}</p>  <br />
-            <Button onClick={() => navigate("/")}>
-            Radera {demo.name} 
-            </Button> </div>)) }
+            <Button children={"Radera " + demo.name} onClick={() => navigate("/")} />
+            </div>)) }
             <br />
             <Button onClick={() => navigate("/")}>Tillbaka</Button>
         </div>

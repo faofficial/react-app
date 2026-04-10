@@ -23,7 +23,6 @@ function App() {
         <Route path="/saveTtsConfig" element={<SaveTtsConfig />}></Route>
         <Route path="/deleteModel" element={<DeleteModel />}></Route>
         <Route path="/deleteDemo" element={<DeleteDemo />}></Route>
-
         <Route path="*" element={<p>Fallback route: sidan hittades inte</p>} />
       </Routes>
     </div>

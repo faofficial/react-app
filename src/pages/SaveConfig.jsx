@@ -8,10 +8,14 @@ const navigate = useNavigate()
 
     return(
 <div>
-    <Button onClick={() => navigate(`/SaveSttConfig`)}>Lägg till Speech-to-text</Button><br />
-    <Button onClick={() => navigate(`/SaveLlmConfig`)}>Lägg till Large-language-model</Button><br />
-    <Button onClick={() => navigate(`/SaveTtsConfig`)}>Lägg till Text-to-speech</Button><br />
+    <Button children={"Lägg till Speech-to-text"} onClick={() => navigate(`/SaveSttConfig`)} /><br />
+    <Button children={"Lägg till Large-language-model"} onClick={() => navigate(`/SaveLlmConfig`)} /><br />
+    <Button children={"Lägg till Text-to-speech"} onClick={() => navigate(`/SaveTtsConfig`)} /><br />
+
+
     <Button onClick={() => navigate("/")}>Tillbaka</Button>
+
+
 </div>
     );
 }

@@ -7,11 +7,11 @@ function Home(){
 
     return(
         <div>
-            <h2>Välkommen till denna sida</h2>
+            <h2>Välkommen</h2>
 
-            <Button onClick={() => navigate("/SaveConfig")} >Gå till spara konfiguration</Button><br />
-            <Button onClick={() => navigate("/DeleteModel")}>Gå till radera modell</Button><br />
-            <Button onClick={() => navigate("/DeleteDemo")}>Gå till radera demo</Button>
+            <Button children={"Gå till spara konfiguration"} onClick={() => navigate("/SaveConfig")} /><br />
+            <Button children={"Gå till sparade modeller"} onClick={() => navigate("/DeleteModel")} /><br />
+            <Button children={"Gå till sparade demos"} onClick={() => navigate("/DeleteDemo")} />
         </div>
     )
 }
